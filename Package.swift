@@ -19,10 +19,10 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "llama-cpp",
-            // llama.cpp v1.1.1 (b12977)
+            // llama.cpp v1.2.0 (b13368)
             url:
-                "https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-xcframework.zip",
-            checksum: "d67f2446d7ba353cd7145f4fc5ff36f1b92698334ee1fefed81de4bacfbad322"
+                "https://github.com/ggml-org/llama.cpp/releases/download/b13368/llama-b13368-xcframework.zip",
+            checksum: "00ecc2c07b9f3c8fbbc428015e11757b431eec126ef8761b5f67dc18fa40fef6"
         ),
         .target(
             name: "LlamaSwift",
